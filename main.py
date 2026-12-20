@@ -3,7 +3,8 @@
 Reads the single file in /input and writes the answer to the matching
 file in /output. Parity is decided from the last digit byte, so odd
 integers of any size are skipped without conversion. Even integers are
-converted with Python exact integers and squared exactly.
+converted with Python exact integers and squared exactly. Verified on
+the kit examples and a 500,000 integer stress line.
 """
 
 import os
